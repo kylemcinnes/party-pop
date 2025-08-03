@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Party Pop GTA - Kids Party Rentals in Mississauga & GTA</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2>🎉 Party Pop GTA</h2>
+            </div>
+            <div class="nav-menu">
+                <a href="#home" class="nav-link">Home</a>
+                <a href="#products" class="nav-link">Products</a>
+                <a href="#booking" class="nav-link">Book Now</a>
+                <a href="#policies" class="nav-link">Policies</a>
+            </div>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">Make Your Party Pop! 🎈</h1>
+            <p class="hero-subtitle">Premium bouncy castles, ball pits, and party packages for unforgettable celebrations in Mississauga & GTA</p>
+            <button class="cta-button" onclick="scrollToSection('booking')">
+                <i class="fas fa-calendar-check"></i>
+                Book Now
+            </button>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="products">
+        <div class="container">
+            <h2 class="section-title">Our Amazing Rentals</h2>
+            <p class="section-subtitle">Safe, clean, and fun equipment for kids of all ages</p>
+            
+            <div class="products-grid">
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="images/ballpit.jpg" alt="Colorful Ball Pit" loading="lazy">
+                    </div>
+                    <div class="product-content">
+                        <h3>🎯 Ball Pit</h3>
+                        <p>Dive into fun with our colorful ball pits! Perfect for toddlers and young children. Includes 500+ soft, safe balls.</p>
+                        <ul class="product-features">
+                            <li>✓ Ages 2-8 years</li>
+                            <li>✓ 8ft x 8ft size</li>
+                            <li>✓ Easy setup</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="images/bouncycastle.jpg" alt="Bouncy Castle" loading="lazy">
+                    </div>
+                    <div class="product-content">
+                        <h3>🏰 Bouncy Castle</h3>
+                        <p>Jump, bounce, and play in our premium inflatable castles! Built with commercial-grade materials for safety.</p>
+                        <ul class="product-features">
+                            <li>✓ Ages 3-12 years</li>
+                            <li>✓ 12ft x 15ft size</li>
+                            <li>✓ Safety netting included</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="images/waterslide.jpg" alt="Water Slide" loading="lazy">
+                    </div>
+                    <div class="product-content">
+                        <h3>💦 Water Slide</h3>
+                        <p>Cool off with our exciting water slides! Perfect for summer parties and hot days. Includes water pump.</p>
+                        <ul class="product-features">
+                            <li>✓ Ages 4-12 years</li>
+                            <li>✓ 15ft x 8ft size</li>
+                            <li>✓ Water pump included</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking Section -->
+    <section id="booking" class="booking">
+        <div class="container">
+            <h2 class="section-title">Book Your Party Equipment</h2>
+            <p class="section-subtitle">Check availability and reserve your perfect party setup</p>
+            
+            <div class="booking-container">
+                <form id="bookingForm" class="booking-form">
+                    <div class="form-group">
+                        <label for="product">Select Equipment *</label>
+                        <select id="product" name="product" required>
+                            <option value="">Choose your rental...</option>
+                            <option value="ballpit">🎯 Ball Pit - $150/day</option>
+                            <option value="bouncycastle">🏰 Bouncy Castle - $250/day</option>
+                            <option value="waterslide">💦 Water Slide - $300/day</option>
+                            <option value="package">🎉 Party Package (All 3) - $600/day</option>
+                        </select>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="date">Event Date *</label>
+                            <input type="date" id="date" name="date" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="time">Event Time *</label>
+                            <select id="time" name="time" required>
+                                <option value="">Select time...</option>
+                                <option value="morning">Morning (9 AM - 1 PM)</option>
+                                <option value="afternoon">Afternoon (1 PM - 5 PM)</option>
+                                <option value="fullday">Full Day (9 AM - 5 PM)</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="name">Full Name *</label>
+                            <input type="text" id="name" name="name" placeholder="Enter your full name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email Address *</label>
+                            <input type="email" id="email" name="email" placeholder="Enter your email" required>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="phone">Phone Number *</label>
+                            <input type="tel" id="phone" name="phone" placeholder="(416) 555-0123" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="guests">Number of Guests</label>
+                            <input type="number" id="guests" name="guests" placeholder="10" min="1" max="50">
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="address">Delivery Address *</label>
+                        <textarea id="address" name="address" placeholder="Enter your full delivery address" rows="3" required></textarea>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="notes">Special Requests</label>
+                        <textarea id="notes" name="notes" placeholder="Any special requests or additional information..." rows="3"></textarea>
+                    </div>
+
+                    <button type="submit" class="submit-button">
+                        <i class="fas fa-check-circle"></i>
+                        Check Availability & Book
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Rental Policy Section -->
+    <section id="policies" class="policies">
+        <div class="container">
+            <h2 class="section-title">Rental Policies</h2>
+            <p class="section-subtitle">Important information to ensure a smooth rental experience</p>
+            
+            <div class="policies-grid">
+                <div class="policy-card">
+                    <div class="policy-icon">
+                        <i class="fas fa-credit-card"></i>
+                    </div>
+                    <h3>Payment</h3>
+                    <p>Full payment required at time of booking to secure your reservation</p>
+                </div>
+
+                <div class="policy-card">
+                    <div class="policy-icon">
+                        <i class="fas fa-cloud-rain"></i>
+                    </div>
+                    <h3>Weather Policy</h3>
+                    <p>Rain date rescheduling available with 24-hour notice</p>
+                </div>
+
+                <div class="policy-card">
+                    <div class="policy-icon">
+                        <i class="fas fa-truck"></i>
+                    </div>
+                    <h3>Delivery & Setup</h3>
+                    <p>Delivery & setup included within Mississauga & GTA</p>
+                </div>
+
+                <div class="policy-card">
+                    <div class="policy-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>Damage Deposit</h3>
+                    <p>Damage deposit required for all rentals (refundable after inspection)</p>
+                </div>
+
+                <div class="policy-card">
+                    <div class="policy-icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <h3>Setup Time</h3>
+                    <p>Setup begins 1 hour before your event time</p>
+                </div>
+
+                <div class="policy-card">
+                    <div class="policy-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3>Supervision</h3>
+                    <p>Adult supervision required at all times during rental period</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>🎉 Party Pop GTA</h3>
+                    <p>Making parties pop across Mississauga and the GTA since 2020!</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-facebook"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-tiktok"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <p><i class="fas fa-phone"></i> (416) 555-POP1</p>
+                    <p><i class="fas fa-envelope"></i> info@partypopgta.ca</p>
+                    <p><i class="fas fa-map-marker-alt"></i> Mississauga, ON</p>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#products">Products</a></li>
+                        <li><a href="#booking">Book Now</a></li>
+                        <li><a href="#policies">Policies</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Service Areas</h4>
+                    <ul class="footer-links">
+                        <li>Mississauga</li>
+                        <li>Brampton</li>
+                        <li>Oakville</li>
+                        <li>Toronto</li>
+                        <li>Etobicoke</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2024 Party Pop GTA. All rights reserved. | Designed with ❤️ for happy kids</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Success Modal -->
+    <div id="successModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>🎉 Booking Request Submitted!</h3>
+                <span class="close">&times;</span>
+            </div>
+            <div class="modal-body">
+                <i class="fas fa-check-circle success-icon"></i>
+                <p>Thanks! We'll confirm availability and get back to you within 24 hours.</p>
+                <p>You'll receive a confirmation email shortly.</p>
+            </div>
+            <div class="modal-footer">
+                <button class="modal-button" onclick="closeModal()">Got it!</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html> 
